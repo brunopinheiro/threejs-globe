@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+        <title>ThreeJS Globe</title>
+        <link rel="stylesheet" href="assets/style.css" />
+        <meta charset="UTF-8" />
+        <script src="https://code.createjs.com/1.0.0/tweenjs.min.js"></script>
+</head>
+
+<body>
+        <script type="importmap">
+        {
+                "imports": {
+                        "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+                        "three/examples/jsm/": "https://unpkg.com/three@0.158.0/examples/jsm/",
+                        "src/": "./src/"
+                }
+        }
+        </script>
+        <div id="container">
+                <canvas id="container-canvas"></canvas>
+        </div>
+        <script type="module" src="src/main.js"></script>
+</body>
+
+</html>
